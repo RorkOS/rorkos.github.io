@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Releases - rorkos</title>
+    <link rel="icon" type="image/svg+xml" href="/RorkOS.svg">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <meta name="description" content="RorkOS releases and downloads.">
+    <meta property="og:title" content="Releases - rorkos">
+    <meta property="og:description" content="RorkOS releases and downloads.">
+    <meta property="og:image" content="https://rorkos.github.io/logo.webp">
+    <meta property="og:url" content="https://rorkos.github.io/releases/">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <a href="/RorkOS.svg" target="_blank"><img src="/RorkOS.svg" alt="rorkos" class="logo-corner"></a>
+    <header>
+        <nav>
+            <a href="/">home</a> |
+            <a href="https://github.com/RorkOS/ror">ror</a> |
+            <a href="https://github.com/RorkOS/rorcut">rorcut</a> |
+            <a href="https://github.com/RorkOS/roriso">roriso</a> |
+            <a href="https://github.com/RorkOS/build-pkg">build-pkg</a> |
+            <a href="/packages/">packages</a> |
+            <a href="/releases/">releases</a>
+        </nav>
+        <h1><a href="/">rorkos</a></h1>
+    </header>
+    <article>
+<h1>releases</h1>
+<h3>latest live images</h3>
+<ul class="plain">
+<li><strong>rorkos-base-x86_64-glibc-2026.10.iso</strong> (1.2 GB)</li>
+<li>init: <code>dinit</code></li>
+<li>shell: <code>bash</code></li>
+<li>coreutils: <code>busybox</code></li>
+<li>bootloader: <code>limine</code></li>
+<li>kernel: <code>linux-xanmod</code></li>
+<li>initramfs: <code>rorcut</code></li>
+<li>libc: <code>glibc</code></li>
+<li>live user: <code>rorkos</code> (password: none / auto-login)</li>
+<li>download: <a href="https://github.com/RorkOS/packages/releases/download/iso/rorkos-base-x86_64-glibc-2026.10.iso">rorkos-base-x86_64-glibc-2026.10.iso</a></li>
+<li>sha256: <code>713a4125fed22d2d211a13442ac6bc18363ab14002c6a7858b760ba99e65203e</code></li>
+</ul>
+<h3>installation & quick boot</h3>
+<p>write to a USB drive:</p>
+<pre><code>dd if=rorkos-base-x86_64-glibc-2026.10.iso of=/dev/sdX bs=4M status=progress conv=fsync
+</code></pre>
+<p>or simply drop the <code>.iso</code> file onto a <a href="https://www.ventoy.net/">Ventoy</a> partition.</p>
+    </article>
+    <footer>
+        <p><a href="https://github.com/RorkOS/">source</a></p>
+    </footer>
+</body>
+</html>

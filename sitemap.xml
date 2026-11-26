@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://rorkos.github.io/</loc>
+        <lastmod>2026-09-04</lastmod>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://rorkos.github.io/packages/</loc>
+        <lastmod>2026-09-04</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://rorkos.github.io/releases/</loc>
+        <lastmod>2026-09-04</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://rorkos.github.io/faq/</loc>
+        <lastmod>2026-09-04</lastmod>
+        <priority>0.5</priority>
+    </url>
+</urlset>

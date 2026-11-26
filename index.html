@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rorkos</title>
+    <link rel="icon" type="image/svg+xml" href="/RorkOS.svg">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <meta name="description" content="Anti-monopoly linux distribution. Choose your init, coreutils, libc, bootloader.">
+    <meta property="og:title" content="rorkos">
+    <meta property="og:description" content="Anti-monopoly linux distribution. Choose your init, coreutils, libc, bootloader.">
+    <meta property="og:image" content="https://rorkos.github.io/logo.webp">
+    <meta property="og:url" content="https://rorkos.github.io/">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <a href="/RorkOS.svg" target="_blank"><img src="/RorkOS.svg" alt="rorkos" class="logo-corner"></a>
+    <header>
+        <nav>
+            <a href="/">home</a> |
+            <a href="https://github.com/RorkOS/ror">ror</a> |
+            <a href="https://github.com/RorkOS/rorcut">rorcut</a> |
+            <a href="https://github.com/RorkOS/roriso">roriso</a> |
+            <a href="https://github.com/RorkOS/build-pkg">build-pkg</a> |
+            <a href="/packages/">packages</a> |
+            <a href="/releases/">releases</a>
+        </nav>
+        <h1><a href="/">rorkos</a></h1>
+    </header>
+    <article>
+<p><em>rorkos</em> is a <a href="https://en.wikipedia.org/wiki/Linux">linux</a> distribution that rejects monopoly. you decide which init system, core utilities, bootloader, shell, and even libc to use.</p>
+<h3>the stack</h3>
+<p><a href="https://github.com/RorkOS/ror"><strong>ror</strong></a> — package manager. parallel downloads, atomic installs with automatic rollback, declarative system config. libc-aware dependency graphs — knows the difference between musl and glibc. gpg signatures on everything.</p>
+<p><a href="https://github.com/RorkOS/rorcut"><strong>rorcut</strong></a> — initramfs builder. works with any init system. resolves kernel module deps, traces shared library chains, builds reproducible cpio archives.</p>
+<p><a href="https://github.com/RorkOS/roriso"><strong>roriso</strong></a> — ISO builder. one command from rootfs to bootable image. works with any bootloader and init. supports x86_64, i686, aarch64.</p>
+<p><a href="https://github.com/RorkOS/build-pkg"><strong>build-pkg</strong></a> — recipe-driven package compilation and build system with dual-libc (glibc / musl) isolated chroots.</p>
+<h3>contribute</h3>
+<p>pull requests welcome on <a href="https://codeberg.org/rorkos/">codeberg</a>.</p>
+<h3>support</h3>
+<p><a href="https://liberapay.com/rorka/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></p>
+    </article>
+    <footer>
+        <p><a href="https://github.com/RorkOS/">source</a></p>
+    </footer>
+</body>
+</html>
